@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banking-multi-agent-support-system"
+version = "1.0.0"
+description = "A capstone project demonstrating multi-agent banking customer support with LangGraph, Groq, Streamlit and SQLite."
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

@@ -1,0 +1,4 @@
+Copyright (c) 2026
+
+All rights reserved unless a separate license is added by the project owner.
+This repository is provided for educational and portfolio demonstration purposes.
